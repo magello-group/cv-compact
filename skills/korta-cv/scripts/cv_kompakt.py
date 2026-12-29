@@ -57,17 +57,39 @@ def size(path):
     return f"{n / 1e6:.1f} MB" if n >= 1e6 else f"{n / 1e3:.0f} kB"
 
 
-def compress(src, dst):
-    if Path(src).resolve() == Path(dst).resolve():
+def protect(src, dst):
+    if Path(src).resolve() == Path(dst).resolve() or (Path(dst).exists() and Path(src).samefile(dst)):
         sys.exit("Välj ett annat filnamn för resultatet, originalet ska inte skrivas över.")
+
+
+def clean(doc):
+    """Tar bort sådant som inte syns men följer med filen: kommentarer, bilagor, skript och metadata utom titeln."""
+    title = (doc.metadata or {}).get("title") or ""
+    notes = 0
+    for page in doc:
+        for annot in list(page.annots()):
+            page.delete_annot(annot)
+            notes += 1
+    files = doc.embfile_names()
+    for name in files:
+        doc.embfile_del(name)
+    doc.scrub(attached_files=True, embedded_files=True, javascript=True, metadata=True, xml_metadata=True, clean_pages=False,
+              hidden_text=False, redactions=False, remove_links=False, reset_fields=False, reset_responses=False, thumbnails=True)
+    doc.set_metadata({"title": title})
+    if notes or files:
+        print(f"Borttaget: {notes} kommentarer och markeringar, {len(files)} bilagor")
+
+
+def compress(src, dst):
+    protect(src, dst)
     doc = pymupdf.open(src)
+    clean(doc)
     before = [p.get_text() for p in doc]
     save(doc, dst)
     if [p.get_text() for p in pymupdf.open(dst)] != before:
         sys.exit("FEL: texten ändrades vid komprimeringen. Använd originalet.")
     if Path(dst).stat().st_size >= Path(src).stat().st_size:
-        shutil.copyfile(src, dst)
-        print("Filen gick inte att göra mindre. Resultatet är en kopia av originalet.")
+        print("Filen gick inte att göra mindre.")
     print(f"{Path(dst).name}: {size(src)} -> {size(dst)}, {len(before)} sidor")
 
 
@@ -148,6 +170,7 @@ document.fonts.ready.then(()=>{
 def build(cfg_path):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
     base = Path(cfg_path).resolve().parent
+    protect(base / cfg["original"], base / cfg["output"])
     src = pymupdf.open(base / cfg["original"])
     keep, cut, end = cfg["keep_pages"], cfg.get("cut_y"), cfg.get("end_pages", [])
     e = html.escape
@@ -215,6 +238,7 @@ def build(cfg_path):
         k = i - keep + (1 if cut else 0)
         if 0 <= k < content:
             page.show_pdf_page(page.rect, layer, k)
+    clean(out)
     out.set_metadata({"title": cfg.get("title", "")})
     out.set_toc([])
     dst = base / cfg["output"]

@@ -15,7 +15,7 @@ Underlaget avgör vad som görs. Läs bara den fil som gäller:
 
 Får du både PDF och Markdown, eller inget CV alls, fråga vilket som gäller. Blanda inte spåren, de har samma gräns men olika längd på texterna.
 
-PDF-spåret kräver en miljö där du kan köra kommandon, Python 3.10+ och Chrome eller Edge. Saknas det, säg det och föreslå Markdown-spåret.
+PDF-spåret kräver en miljö där du kan köra kommandon, Python 3.11+ och Chrome eller Edge. Saknas det, säg det och föreslå Markdown-spåret.
 
 CV:n innehåller personuppgifter. Arbeta utanför git-repon och ladda inte upp CV:t eller arbetsfilerna någonstans.
 

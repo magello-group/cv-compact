@@ -1,6 +1,9 @@
 # CV:n innehåller personuppgifter och får aldrig checkas in
 *.pdf
 *.docx
+/*.md
+!/README.md
+!/AGENTS.md
 arbete/
 inspect.txt
 config.json

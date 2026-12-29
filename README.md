@@ -61,7 +61,7 @@ Exemplet är ett påhittat CV som har körts genom skriptet. Layouten efterlikna
 
 ## Krav
 
-- **PDF:** Claude Code, Python 3.10+ och Chrome eller Edge. CV:t ska vara i Magellos PDF-mall.
+- **PDF:** Claude Code, Python 3.11+ och Chrome eller Edge. CV:t ska vara i Magellos PDF-mall.
 - **Markdown:** inget extra.
 
 ## Viktigt

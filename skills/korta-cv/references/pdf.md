@@ -17,7 +17,7 @@ Skriptet ligger i skillens mapp. Ersätt `SKILL` nedan med den absoluta sökväg
 
 ```bash
 python3 -m venv venv
-venv/bin/pip install pymupdf
+venv/bin/pip install pymupdf==2.3
 venv/bin/python SKILL/scripts/cv_kompakt.py inspect original.pdf > inspect.txt
 ```
 
@@ -115,6 +115,7 @@ Ge användaren PDF:en och berätta kort:
 - antal sidor och filstorlek före och efter, samt vilken gräns som användes
 - vilket uppdrag som är det sista i full form
 - vilka uppdrag som slogs ihop och vilka kunder som fick initialer
+- var arbetsmappen ligger, och att den innehåller originalet och all text ur CV:t. Föreslå att den raderas när PDF:en är godkänd, men radera den inte utan ett ja
 - att de korta beskrivningarna är nyskrivna och behöver läsas av en människa före utskick
 
 Är PDF:en över 10 sidor, avsluta med [frågan om att kompaktera mer](../SKILL.md#om-cvt-fortfarande-är-över-10-sidor).
@@ -129,4 +130,4 @@ Vill användaren bara ha en mindre fil, eller finns inget att korta, komprimera 
 venv/bin/python SKILL/scripts/cv_kompakt.py compress original.pdf fornamn-efternamn-mindre.pdf
 ```
 
-Bilder över 220 dpi räknas om till 150 dpi. Titta på några sidor med foto och logotyper innan du lämnar över filen, och berätta storleken före och efter. `build` komprimerar redan på samma sätt.
+Bilder över 220 dpi räknas om till 150 dpi. Kommentarer, markeringar, bilagor och metadata utom titeln tas bort, även vid `build`. Skriptet skriver ut hur många, berätta det för användaren. Titta på några sidor med foto och logotyper innan du lämnar över filen, och berätta storleken före och efter. `build` komprimerar redan på samma sätt.

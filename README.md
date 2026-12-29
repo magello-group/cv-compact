@@ -5,7 +5,7 @@ En instruktion som får Claude att korta ner långa konsult-CV:n. Allt finns i [
 ## Så använder du den
 
 - Bifoga CV:t som PDF, eller klistra in det som Markdown, i Claude.
-- Skriv: *Följ instruktionen i `<länk till AGENTS.md>` och korta ner CV:t.*
+- Skriv: *Följ instruktionen i [AGENTS.md](AGENTS.md). och korta ner CV:t.*
 - Läs igenom resultatet innan det skickas till kund.
 
 ## PDF in, ny PDF ut

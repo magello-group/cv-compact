@@ -10,20 +10,22 @@ Välj ett av sätten. Resultatet blir detsamma.
 
 ### Installera i Claude-appen, utan terminal
 
-1. Öppna Claude-appen på datorn och välj **Code**.
-2. Starta en ny session på den egna datorn (lokalt, inte i molnet) och klistra in:
+1. Öppna **Plugins** i sidomenyn i Claude-appen. Välj **Add** och **Add marketplace**.
+2. Klistra in adressen och klicka på **Sync**:
 
    ```text
-   Installera skillen cv-compact. Följ avsnittet "Installera eller uppdatera skillen" i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md
+   magello-group/magello-marketplace
    ```
 
-3. Godkänn när Claude frågar om det får köra kommandona.
-4. Starta en ny session när Claude säger att det är klart.
+   Det är listan över alla Magellos skills. Du lägger bara till den en gång.
+
+3. Håll muspekaren över raden med cv-compact och klicka på **+**.
+4. Starta en ny session.
 
 ### Installera med terminalen
 
 ```bash
-claude plugin marketplace add magello-group/cv-compact
+claude plugin marketplace add magello-group/magello-marketplace
 ```
 
 ```bash
@@ -32,7 +34,9 @@ claude plugin install cv-compact@magello
 
 ### Uppdatera till en ny version
 
-Klistra in i Claude-appen:
+Öppna **Plugins** i Claude-appen och välj **Check for updates** i marknadsplatsens meny.
+
+Har du installerat med terminalen, klistra in det här i en lokal session under **Code**:
 
 ```text
 Uppdatera skillen cv-compact. Följ avsnittet "Installera eller uppdatera skillen" i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md

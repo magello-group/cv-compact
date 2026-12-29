@@ -10,7 +10,7 @@ h1{font:500 118px/1.04 'Roboto Condensed';color:#231a1e}h2{font:500 76px/1.08 'R
 .pg{position:absolute;background:#fff;border-radius:6px;box-shadow:0 14px 40px #5a203a2e;overflow:hidden}.pg img{width:100%;display:block}
 .card{background:#fff;border-radius:26px;box-shadow:0 18px 60px #5a203a1f;padding:52px}
 .step{display:flex;gap:26px;align-items:flex-start;margin-top:36px;font-size:36px;line-height:1.35}.n{flex:none;width:58px;height:58px;border-radius:50%;background:#C91F74;color:#fff;display:grid;place-items:center;font-weight:500;font-size:32px}
-.term{background:#241A20;border-radius:22px;box-shadow:0 24px 70px #5a203a4d;color:#F7EDF1;font:26px/1.8 Menlo;padding:0 44px 44px;height:640px}
+.term{background:#241A20;border-radius:22px;box-shadow:0 24px 70px #5a203a4d;color:#F7EDF1;font:23px/1.95 Menlo;padding:0 44px 44px;height:640px}
 .bar{height:66px;display:flex;gap:12px;align-items:center;margin-left:-14px}.bar i{width:18px;height:18px;border-radius:50%;background:#5b4751}
 .ok{color:#8EE0B0}.dim{color:#BBA5AF}.pr{color:#FF8CC4}
 .win{background:#fff;border-radius:22px;box-shadow:0 18px 60px #5a203a26;height:680px;position:absolute;overflow:hidden;font-size:32px}
@@ -20,33 +20,35 @@ h1{font:500 118px/1.04 'Roboto Condensed';color:#231a1e}h2{font:500 76px/1.08 'R
 .note{position:absolute;right:100px;bottom:64px;font-size:26px;color:#6d5b63}
 .prog{position:absolute;left:0;bottom:0;height:10px;background:#EC008C;z-index:9}
 code{font-family:Menlo;font-size:.86em;background:#F6E6EC;border-radius:8px;padding:2px 10px}
+.shot{position:absolute;left:820px;top:250px;width:1000px;overflow:hidden;background:#fff;box-shadow:0 18px 60px #5a203a26}.shot>div{position:absolute;left:0;width:741px;transform:scale(1.3495);transform-origin:0 0;margin-top:0}.shot img{display:block}
 </style><body><div class="bg"></div><img class="brand" src="magello-magenta.svg" alt="Magello"><div class="prog" id="prog"></div>
 
 <section class="s" data-t="0,7"><div class="L" style="width:900px;top:330px"><h1 style="font-size:102px">Installera<br>skillen <span class="p">cv-compact</span></h1><p class="sub" style="margin-top:36px" data-in=".9">Så kortar du långa CV:n med Claude</p></div><div id="fan"></div></section>
 <section class="s" data-t="7,17"><div class="L"><h2>Vad gör den?</h2><div class="sub" style="margin-top:34px" data-in=".6">Uppdrag från de senaste 10 åren behålls som de är.</div><div class="sub" style="margin-top:26px" data-in="4.2">Äldre uppdrag blir två rader.</div><div style="margin-top:44px;font:500 92px 'Roboto Condensed'" class="p" data-in="5.6">10 → 5 sidor</div></div><div id="grid"></div><div class="note">Påhittat CV</div></section>
 <section class="s" data-t="17,25"><div style="position:absolute;left:100px;top:200px"><h2>Två sätt att installera</h2></div>
-<div class="card" style="position:absolute;left:100px;top:380px;width:830px;height:400px" data-in=".7"><div class="k">Sätt 1</div><h2>I Claude-appen</h2><p class="sub" style="margin-top:26px">Utan terminal.<br>Claude installerar åt dig.</p></div>
+<div class="card" style="position:absolute;left:100px;top:380px;width:830px;height:400px" data-in=".7"><div class="k">Sätt 1</div><h2>I Claude-appen</h2><p class="sub" style="margin-top:26px">Utan terminal.<br>Du klickar dig fram.</p></div>
 <div class="card" style="position:absolute;left:990px;top:380px;width:830px;height:400px" data-in="2.2"><div class="k">Sätt 2</div><h2>Med terminalen</h2><p class="sub" style="margin-top:26px">Två kommandon.</p></div>
 <div class="sub" style="position:absolute;left:100px;top:840px;font-size:32px" data-in="3.6">För CV:n i PDF behövs även Python 3.11+ och Chrome eller Edge.</div></section>
-<section class="s" data-t="25,41"><div class="L"><div class="k">Sätt 1</div><h2>I Claude-appen</h2>
-<div class="step" data-in=".6"><div class="n">1</div><div>Öppna appen och välj <b>Code</b>. Starta en ny lokal session.</div></div><div class="step" data-in="3.4"><div class="n">2</div><div>Klistra in meddelandet från README.</div></div><div class="step" data-in="7.4"><div class="n">3</div><div>Godkänn när Claude frågar.</div></div><div class="step" data-in="11.4"><div class="n">4</div><div>Starta en ny session. Klart!</div></div></div>
-<div class="R win"><div class="top" style="gap:14px"><span id="tab" style="padding:8px 24px;border-radius:10px;color:#231a1e;font-weight:500">Code</span></div>
-<div data-in="3.6" style="position:absolute;right:46px;top:110px;width:780px;background:#F6E6EC;border-radius:24px;padding:30px;font-size:30px;line-height:1.45">Installera skillen cv-compact. Följ avsnittet ”Installera eller uppdatera skillen” i <span style="overflow-wrap:anywhere">https://github.com/magello-group/cv-compact/blob/main/AGENTS.md</span></div>
-<div data-in="7.4" style="position:absolute;left:46px;top:370px;width:780px;border:2px solid #e6d9de;border-radius:18px;padding:26px 30px;font-size:30px"><div>Får Claude köra kommandot?</div><div id="ok" style="display:inline-block;margin-top:18px;border-radius:12px;padding:12px 30px;color:#fff;font-weight:500">Tillåt</div></div>
-<div data-in="10.4" style="position:absolute;left:46px;top:560px;font-size:34px"><span style="color:#1F7A3D">✔</span> cv-compact är installerad.</div></div><div class="note">Förenklad bild. Meddelandet finns att kopiera i README på GitHub.</div></section>
-<section class="s" data-t="41,59"><div class="L"><div class="k">Sätt 2</div><h2>Med terminalen</h2>
-<div class="step" data-in=".6"><div class="n">1</div><div>Öppna terminalen och lägg till Magellos källa.</div></div><div class="step" data-in="6.6"><div class="n">2</div><div>Installera skillen.</div></div><div class="step" data-in="12.4"><div class="n">3</div><div>Starta en ny session. Klart!</div></div></div>
+<section class="s" data-t="25,45"><div class="L"><div class="k">Sätt 1</div><h2>I Claude-appen</h2>
+<div class="step" data-in="0.6"><div class="n">1</div><div>Öppna <b>Plugins</b>. Välj <b>Add</b> och <b>Add marketplace</b>.</div></div><div class="step" data-in="6"><div class="n">2</div><div>Klistra in adressen och klicka på <b>Sync</b>.<br><code style="display:inline-block;margin-top:14px;padding:8px 16px;font-size:26px">magello-group/magello-marketplace</code></div></div><div class="step" data-in="11.6"><div class="n">3</div><div>Håll muspekaren över <b>Cv compact</b> och klicka på <b>+</b>.</div></div><div class="step" data-in="16"><div class="n">4</div><div>Starta en ny session. Klart!</div></div></div>
+<div class="shot" style="height:567px" data-in="0.6" data-out="5.9"><div style="top:0"><img src="app-1-add.png"></div></div>
+<div class="shot" style="width:944px;height:680px" data-in="6" data-out="11.5"><div style="top:-44.5px"><img src="app-2-adress.png"></div></div>
+<div class="shot" style="height:594px" data-in="11.6" data-out="15.9"><div style="top:0"><img src="app-3-installera.png"></div></div>
+<div class="shot" style="height:318px" data-in="16"><div style="top:0"><img src="app-4-klart.png"></div></div>
+<div class="note">Skärmdumpar från Claude, med texten anpassad till cv-compact</div></section>
+<section class="s" data-t="45,59"><div class="L"><div class="k">Sätt 2</div><h2>Med terminalen</h2>
+<div class="step" data-in=".6"><div class="n">1</div><div>Öppna terminalen och lägg till Magellos källa.</div></div><div class="step" data-in="5.2"><div class="n">2</div><div>Installera skillen.</div></div><div class="step" data-in="9.4"><div class="n">3</div><div>Starta en ny session. Klart!</div></div></div>
 <div class="R term"><div class="bar"><i></i><i></i><i></i></div>
-<div><span class="pr">$ </span><span data-type="1.4,26">claude plugin marketplace add magello-group/cv-compact</span></div><div class="ok" data-in="4.6">✔ Successfully added marketplace: magello</div><br>
-<div data-in="6.6"><span class="pr">$ </span><span data-type="7.2,26">claude plugin install cv-compact@magello</span></div><div class="ok" data-in="9.8">✔ Successfully installed plugin: cv-compact@magello</div><br>
-<div data-in="12.4"><span class="pr">$ </span><span data-type="13,14">claude</span></div></div><div class="note">Kommandona finns att kopiera i README på GitHub</div></section>
+<div><span class="pr">$ </span><span data-type="1.2,28">claude plugin marketplace add magello-group/magello-marketplace</span></div><div class="ok" data-in="3.8">✔ Successfully added marketplace: magello</div><br>
+<div data-in="5.2"><span class="pr">$ </span><span data-type="5.8,28">claude plugin install cv-compact@magello</span></div><div class="ok" data-in="7.8">✔ Successfully installed plugin: cv-compact@magello</div><br>
+<div data-in="9.4"><span class="pr">$ </span><span data-type="9.9,14">claude</span></div></div><div class="note">Kommandona finns att kopiera i README på GitHub</div></section>
 <section class="s" data-t="59,70"><div class="L"><h2>Så använder du den</h2><div class="step" data-in=".6"><div class="n">1</div><div>Bifoga CV:t i Claude.</div></div><div class="step" data-in="2.6"><div class="n">2</div><div>Skriv vad du vill ha.</div></div><div class="step" data-in="6.4"><div class="n">3</div><div>Få tillbaka ett kortare CV.</div></div></div>
 <div class="R win" style="background:#FFFDFD"><div style="position:absolute;right:46px;top:56px;width:600px;background:#F6E6EC;border-radius:24px;padding:32px"><div data-in="1" style="background:#fff;border-radius:14px;padding:20px 26px;margin-bottom:22px"><b class="p">PDF</b>&nbsp; test-testsson.pdf</div><span style="font-size:36px" data-type="3,17">Korta ner det här CV:t</span>&nbsp;</div>
 <div data-in="6.6" style="position:absolute;left:46px;top:330px;width:760px"><div style="font-size:36px;line-height:1.4">Klart. CV:t gick från 10 till 5 sidor.</div><div style="margin-top:28px;border:2px solid #E88BB6;border-radius:18px;padding:28px 32px"><b class="p">PDF</b>&nbsp; test-testsson-kompakt.pdf</div></div></div><div class="note">Förenklad bild med påhittat CV</div></section>
 <section class="s" data-t="70,81.4"><div style="position:absolute;left:100px;top:200px"><h2>Kom ihåg</h2></div>
 <div class="card" style="position:absolute;left:100px;top:350px;width:540px;height:510px" data-in=".6"><h2 style="font-size:52px" class="p">Läs igenom</h2><p class="sub" style="margin-top:24px">De korta texterna är nyskrivna av AI. Granska dem innan CV:t går till kund.</p></div>
 <div class="card" style="position:absolute;left:690px;top:350px;width:540px;height:510px" data-in="3"><h2 style="font-size:52px" class="p">Skydda CV:t</h2><p class="sub" style="margin-top:24px">Det innehåller personuppgifter. Lägg aldrig upp det på GitHub.</p></div>
-<div class="card" style="position:absolute;left:1280px;top:350px;width:540px;height:510px" data-in="5.4"><h2 style="font-size:52px" class="p">Håll den uppdaterad</h2><p class="sub" style="margin-top:24px">Be Claude uppdatera skillen då och då. Meddelandet att klistra in finns i README.</p></div></section>
+<div class="card" style="position:absolute;left:1280px;top:350px;width:540px;height:510px" data-in="5.4"><h2 style="font-size:52px" class="p">Håll den uppdaterad</h2><p class="sub" style="margin-top:24px">Välj Check for updates i marknadsplatsens meny under Plugins.</p></div></section>
 <section class="s" data-t="81.4,89"><div style="position:absolute;left:100px;top:350px"><h1>Nu kan du <span class="p">korta CV:n</span></h1><p class="sub" style="margin-top:44px;font-size:44px">Kommandon och instruktioner finns här:</p><p style="margin-top:20px;font-size:52px;font-weight:500">github.com/magello-group/cv-compact</p></div></section>
 
 <svg class="cur" id="cur" viewBox="0 0 24 24"><path d="M4 2l15 11-7 1 4 7-3 1.500-4-7-5 5z" fill="#231a1e" stroke="#fff" stroke-width="1.500"/></svg>
@@ -57,7 +59,7 @@ for(let i=0;i<5;i++)fan.innerHTML+=`<div class="pg f"><img src="k${[4,3,2,1,0][i
 for(let i=0;i<10;i++)grid.innerHTML+=`<div class="pg o"><img src="o${i}.png"></div>`;
 for(let i=0;i<5;i++)grid.innerHTML+=`<div class="pg q"><img src="k${i}.png"></div>`;
 $('[data-type]').forEach(e=>{e.full=e.textContent;e.style.whiteSpace='pre-wrap'});
-const DUR=89, C=[[25,[1300,900],[[8.8,965,675],[8.9,965,675]],7.7]];
+const DUR=89, C=[[25,[1400,900],[[4,1528,683],[4.4,1528,683]],3],[25,[1300,960],[[9.8,1628,828],[10.2,1628,828]],8.8],[25,[1300,820],[[14.2,1746,730],[14.6,1746,730]],13.2]];
 window.DUR=DUR;
 window.render=t=>{
  document.getElementById('prog').style.width=t/DUR*1920+'px';
@@ -73,5 +75,4 @@ window.render=t=>{
  const cur=document.getElementById('cur');cur.style.opacity=0;
  for(const[a,from,pts,st]of C){const u=t-a;const end=pts[1][0]+.9;if(u>st&&u<end){let p=from,q=st;for(const[w,x,y]of pts){if(u<w){const k=E((u-q)/(Math.min(w-q,.9)));p=[mix(p[0],x,k),mix(p[1],y,k)];break}p=[x,y];q=w+.35}
    cur.style.opacity=Math.min(1,(u-st)*5,(end-u)*5);cur.style.left=p[0]+'px';cur.style.top=p[1]+'px'}}
- document.getElementById('tab').style.background=t-25>1?'#fff':'';document.getElementById('ok').style.background=t-25>9?'#1F7A3D':'#231a1e';
-};render(0)</script></body></html>
+ };render(0)</script></body></html>

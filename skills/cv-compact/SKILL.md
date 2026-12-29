@@ -1,5 +1,5 @@
 ---
-name: korta-cv
+name: cv-compact
 description: Kortar ner långa konsult-CV:n i Magellos format, både antal sidor och filstorlek. PDF in ger ny PDF i samma utseende, Markdown in ger Markdown. Använd när någon vill korta, kompaktera, komprimera, banta eller förkorta ett CV eller en konsultprofil, få ner sidantalet eller filstorleken (MB), eller anpassa ett långt CV efter en jobbannons eller ett avrop, även om Magello inte nämns.
 ---
 

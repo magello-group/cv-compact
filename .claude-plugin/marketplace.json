@@ -1,10 +1,10 @@
 {
-  "name": "magello-cv",
+  "name": "magello",
   "owner": {"name": "Magello"},
   "description": "Magellos verktyg för konsult-CV:n",
   "plugins": [
     {
-      "name": "korta-cv",
+      "name": "cv-compact",
       "source": "./",
       "description": "Kortar ner långa Magello-CV:n, både sidor och filstorlek."
     }

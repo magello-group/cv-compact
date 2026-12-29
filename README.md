@@ -4,7 +4,7 @@ En Claude-skill som kortar ner långa konsult-CV:n, både antal sidor och filsto
 
 ## Installera skillen cv-compact
 
-**[Se instruktionsfilmen (87 sekunder, utan ljud)](film/installera-cv-compact.mp4)**
+**[Se instruktionsfilmen (89 sekunder, med musik)](film/installera-cv-compact.mp4)**
 
 Välj ett av sätten. Resultatet blir detsamma.
 

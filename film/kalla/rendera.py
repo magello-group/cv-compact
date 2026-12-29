@@ -1,6 +1,8 @@
 """Renderar filmen. Kräver Chrome, ffmpeg och: pip install playwright
 
 python rendera.py ut.mp4
+
+Ljudet kommer från ljud.m4a, som görs med ljud.sh.
 """
 import subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
@@ -39,5 +41,6 @@ if __name__ == "__main__":
             files = list(pool.map(part, [(n, f"{tmp}/{n}.mp4") for n in range(PARTS)]))
         lista = Path(tmp, "lista.txt")
         lista.write_text("".join(f"file '{f}'\n" for f in files))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy",
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+                        "-i", str(Path(__file__).resolve().with_name("ljud.m4a")), "-map", "0:v", "-map", "1:a", "-c", "copy",
                         "-movflags", "+faststart", sys.argv[1]], check=True)

@@ -2,7 +2,7 @@
 *{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;background:#FBF6F6;font-family:Roboto;color:#231a1e;position:relative}
 .bg{position:absolute;right:-420px;top:-420px;width:1300px;height:1300px;border-radius:50%;border:190px solid #F6E6EC}
 .s{position:absolute;inset:0;opacity:0}
-.brand{position:absolute;left:100px;top:62px;font:500 34px 'Roboto Condensed';color:#E02B86;z-index:9}
+.brand{position:absolute;right:100px;top:46px;height:72px;z-index:9}
 h1{font:500 118px/1.04 'Roboto Condensed';color:#231a1e}h2{font:500 76px/1.08 'Roboto Condensed'}
 .p{color:#C91F74}.sub{font-size:38px;line-height:1.4;color:#5d4d54}
 .L{position:absolute;left:100px;top:250px;width:640px}.R{position:absolute;left:820px;top:200px;width:1000px}
@@ -18,9 +18,9 @@ h1{font:500 118px/1.04 'Roboto Condensed';color:#231a1e}h2{font:500 76px/1.08 'R
 .btn{position:absolute;border-radius:12px;padding:14px 28px;font-weight:500}
 .cur{position:absolute;width:44px;height:44px;z-index:8}
 .note{position:absolute;right:100px;bottom:64px;font-size:26px;color:#6d5b63}
-.prog{position:absolute;left:0;bottom:0;height:10px;background:#E02B86;z-index:9}
+.prog{position:absolute;left:0;bottom:0;height:10px;background:#EC008C;z-index:9}
 code{font-family:Menlo;font-size:.86em;background:#F6E6EC;border-radius:8px;padding:2px 10px}
-</style><body><div class="bg"></div><div class="brand">Magello</div><div class="prog" id="prog"></div>
+</style><body><div class="bg"></div><img class="brand" src="magello-magenta.svg" alt="Magello"><div class="prog" id="prog"></div>
 
 <section class="s" data-t="0,7"><div class="L" style="width:900px;top:330px"><h1 style="font-size:102px">Installera<br>skillen <span class="p">cv-compact</span></h1><p class="sub" style="margin-top:36px" data-in=".9">Så kortar du långa CV:n med Claude</p></div><div id="fan"></div></section>
 <section class="s" data-t="7,17"><div class="L"><h2>Vad gör den?</h2><div class="sub" style="margin-top:34px" data-in=".6">Uppdrag från de senaste 10 åren behålls som de är.</div><div class="sub" style="margin-top:26px" data-in="4.2">Äldre uppdrag blir två rader.</div><div style="margin-top:44px;font:500 92px 'Roboto Condensed'" class="p" data-in="5.6">10 → 5 sidor</div></div><div id="grid"></div><div class="note">Påhittat CV</div></section>
@@ -43,11 +43,11 @@ code{font-family:Menlo;font-size:.86em;background:#F6E6EC;border-radius:8px;padd
 <section class="s" data-t="59,70"><div class="L"><h2>Så använder du den</h2><div class="step" data-in=".6"><div class="n">1</div><div>Bifoga CV:t i Claude.</div></div><div class="step" data-in="2.6"><div class="n">2</div><div>Skriv vad du vill ha.</div></div><div class="step" data-in="6.4"><div class="n">3</div><div>Få tillbaka ett kortare CV.</div></div></div>
 <div class="R win" style="background:#FFFDFD"><div style="position:absolute;right:46px;top:56px;width:600px;background:#F6E6EC;border-radius:24px;padding:32px"><div data-in="1" style="background:#fff;border-radius:14px;padding:20px 26px;margin-bottom:22px"><b class="p">PDF</b>&nbsp; test-testsson.pdf</div><span style="font-size:36px" data-type="3,17">Korta ner det här CV:t</span>&nbsp;</div>
 <div data-in="6.6" style="position:absolute;left:46px;top:330px;width:760px"><div style="font-size:36px;line-height:1.4">Klart. CV:t gick från 10 till 5 sidor.</div><div style="margin-top:28px;border:2px solid #E88BB6;border-radius:18px;padding:28px 32px"><b class="p">PDF</b>&nbsp; test-testsson-kompakt.pdf</div></div></div><div class="note">Förenklad bild med påhittat CV</div></section>
-<section class="s" data-t="70,81"><div style="position:absolute;left:100px;top:200px"><h2>Kom ihåg</h2></div>
+<section class="s" data-t="70,81.4"><div style="position:absolute;left:100px;top:200px"><h2>Kom ihåg</h2></div>
 <div class="card" style="position:absolute;left:100px;top:350px;width:540px;height:510px" data-in=".6"><h2 style="font-size:52px" class="p">Läs igenom</h2><p class="sub" style="margin-top:24px">De korta texterna är nyskrivna av AI. Granska dem innan CV:t går till kund.</p></div>
 <div class="card" style="position:absolute;left:690px;top:350px;width:540px;height:510px" data-in="3"><h2 style="font-size:52px" class="p">Skydda CV:t</h2><p class="sub" style="margin-top:24px">Det innehåller personuppgifter. Lägg aldrig upp det på GitHub.</p></div>
 <div class="card" style="position:absolute;left:1280px;top:350px;width:540px;height:510px" data-in="5.4"><h2 style="font-size:52px" class="p">Håll den uppdaterad</h2><p class="sub" style="margin-top:24px">Be Claude uppdatera skillen då och då. Meddelandet att klistra in finns i README.</p></div></section>
-<section class="s" data-t="81,87"><div style="position:absolute;left:100px;top:350px"><h1>Nu kan du <span class="p">korta CV:n</span></h1><p class="sub" style="margin-top:44px;font-size:44px">Kommandon och instruktioner finns här:</p><p style="margin-top:20px;font-size:52px;font-weight:500">github.com/magello-group/cv-compact</p></div></section>
+<section class="s" data-t="81.4,89"><div style="position:absolute;left:100px;top:350px"><h1>Nu kan du <span class="p">korta CV:n</span></h1><p class="sub" style="margin-top:44px;font-size:44px">Kommandon och instruktioner finns här:</p><p style="margin-top:20px;font-size:52px;font-weight:500">github.com/magello-group/cv-compact</p></div></section>
 
 <svg class="cur" id="cur" viewBox="0 0 24 24"><path d="M4 2l15 11-7 1 4 7-3 1.500-4-7-5 5z" fill="#231a1e" stroke="#fff" stroke-width="1.500"/></svg>
 <script>
@@ -57,7 +57,7 @@ for(let i=0;i<5;i++)fan.innerHTML+=`<div class="pg f"><img src="k${[4,3,2,1,0][i
 for(let i=0;i<10;i++)grid.innerHTML+=`<div class="pg o"><img src="o${i}.png"></div>`;
 for(let i=0;i<5;i++)grid.innerHTML+=`<div class="pg q"><img src="k${i}.png"></div>`;
 $('[data-type]').forEach(e=>{e.full=e.textContent;e.style.whiteSpace='pre-wrap'});
-const DUR=87, C=[[25,[1300,900],[[8.8,965,675],[8.9,965,675]],7.7]];
+const DUR=89, C=[[25,[1300,900],[[8.8,965,675],[8.9,965,675]],7.7]];
 window.DUR=DUR;
 window.render=t=>{
  document.getElementById('prog').style.width=t/DUR*1920+'px';
@@ -69,7 +69,7 @@ window.render=t=>{
  $('.f').forEach((e,i)=>{const k=E((t+.6-i*.12)/1.1);e.style.cssText+=`;width:430px;left:${1240+(i-2)*90*k}px;top:${230+Math.abs(i-2)*0+ (4-i)*14}px;transform:rotate(${(i-2)*5*k}deg);transform-origin:50% 120%`});
  const u=t-7;
  $('.o').forEach((e,i)=>{const k=E((u-.2-i*.07)/.6),z=E((u-4.2)/.6);e.style.cssText+=`;width:186px;left:${820+i%5*203}px;top:${230+(i/5|0)*300}px;opacity:${k*(1-z)};transform:scale(${mix(1,.9,z)})`});
- $('.q').forEach((e,i)=>{const k=E((u-4.6-i*.1)/.7);const big=i==2;e.style.cssText+=big?`;width:500px;left:1070px;top:180px;z-index:2;opacity:${k}`:`;width:300px;left:${[800,900,0,1440,1530][i]}px;top:${[210,440,0,440,210][i]}px;z-index:${i==1||i==3?1:0};opacity:${k*.95}`});
+ $('.q').forEach((e,i)=>{const k=E((u-4.6-i*.1)/.7);const big=i==2;e.style.cssText+=big?`;width:500px;left:1070px;top:206px;z-index:2;opacity:${k}`:`;width:300px;left:${[800,900,0,1440,1530][i]}px;top:${[210,440,0,440,210][i]}px;z-index:${i==1||i==3?1:0};opacity:${k*.95}`});
  const cur=document.getElementById('cur');cur.style.opacity=0;
  for(const[a,from,pts,st]of C){const u=t-a;const end=pts[1][0]+.9;if(u>st&&u<end){let p=from,q=st;for(const[w,x,y]of pts){if(u<w){const k=E((u-q)/(Math.min(w-q,.9)));p=[mix(p[0],x,k),mix(p[1],y,k)];break}p=[x,y];q=w+.35}
    cur.style.opacity=Math.min(1,(u-st)*5,(end-u)*5);cur.style.left=p[0]+'px';cur.style.top=p[1]+'px'}}

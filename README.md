@@ -1,57 +1,26 @@
 # Korta ner långa Magello-CV:n med Claude
 
-En Claude-skill som kortar ner långa konsult-CV:n, både antal sidor och filstorlek.
+Långa konsult-CV:n är svåra att läsa och tunga att skicka. Den här skillen låter Claude korta ner dem, både antal sidor och filstorlek. De senaste uppdragen står kvar i sin helhet och de äldre blir en kompakt lista.
 
-## Installera skillen cv-compact
+I exemplet nedan går ett påhittat CV från 10 till 5 sidor.
 
-**[Se instruktionsfilmen (89 sekunder, med musik)](film/installera-cv-compact.mp4)**
+## Exempel: ett CV före och efter kortning
 
-Välj ett av sätten. Resultatet blir detsamma.
+Exemplet är ett påhittat CV som har körts genom skriptet. Layouten efterliknar Magellos mall men är förenklad.
 
-### Installera i Claude-appen, utan terminal
+### Före: 10 sidor med fullständiga uppdrag
 
-1. Öppna **Plugins** i sidomenyn i Claude-appen. Välj **Add** och **Add marketplace**.
-2. Klistra in adressen och klicka på **Sync**:
+![Påhittat CV före kortning, 10 sidor med ett eller två fullständiga uppdrag per sida](skills/cv-compact/assets/fore.png)
 
-   ```text
-   magello-group/magello-marketplace
-   ```
+### Efter: 5 sidor med äldre uppdrag i en kompakt lista
 
-   Det är listan över alla Magellos skills. Du lägger bara till den en gång.
+![Samma CV efter kortning, 5 sidor där äldre uppdrag står i en kompakt lista](skills/cv-compact/assets/efter.png)
 
-3. Håll muspekaren över raden med cv-compact och klicka på **+**.
-4. Starta en ny session.
+### Närbild: här börjar listan med äldre uppdrag
 
-### Installera med terminalen
+Kunder utan logotyp får initialer.
 
-```bash
-claude plugin marketplace add magello-group/magello-marketplace
-```
-
-```bash
-claude plugin install cv-compact@magello
-```
-
-### Uppdatera till en ny version
-
-Öppna **Plugins** i Claude-appen och välj **Check for updates** i marknadsplatsens meny.
-
-Har du installerat med terminalen, klistra in det här i en lokal session under **Code**:
-
-```text
-Uppdatera skillen cv-compact. Följ avsnittet "Installera eller uppdatera skillen" i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md
-```
-
-## Korta ner ett CV, steg för steg
-
-1. Bifoga CV:t som PDF, eller klistra in det som Markdown, och skriv till exempel *Korta ner det här CV:t*.
-2. Läs igenom resultatet innan det skickas till kund.
-
-Vill du bara ha en mindre fil, skriv *Minska filstorleken på det här CV:t*.
-
-### Använd instruktionen utan att installera
-
-Skriv *Följ instruktionen i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md och korta ner CV:t.*
+<img src="skills/cv-compact/assets/overgang.png" width="600" alt="Sida med ett fullständigt uppdrag överst och listan Tidigare uppdrag under">
 
 ## Vad som händer med ett CV i PDF
 
@@ -60,24 +29,6 @@ Skriv *Följ instruktionen i https://github.com/magello-group/cv-compact/blob/ma
 - Utbildning, språk och övriga kompetenser behålls.
 - Magellos utseende behålls och sidnumren räknas om.
 - Bilder över 220 dpi räknas om till 150 dpi, så att filen blir mindre.
-
-### Exempel: ett CV före och efter kortning
-
-Exemplet är ett påhittat CV som har körts genom skriptet. Layouten efterliknar Magellos mall men är förenklad.
-
-#### Före: 10 sidor med fullständiga uppdrag
-
-![Påhittat CV före kortning, 10 sidor med ett eller två fullständiga uppdrag per sida](skills/cv-compact/assets/fore.png)
-
-#### Efter: 5 sidor med äldre uppdrag i en kompakt lista
-
-![Samma CV efter kortning, 5 sidor där äldre uppdrag står i en kompakt lista](skills/cv-compact/assets/efter.png)
-
-#### Närbild: här börjar listan med äldre uppdrag
-
-Kunder utan logotyp får initialer.
-
-<img src="skills/cv-compact/assets/overgang.png" width="600" alt="Sida med ett fullständigt uppdrag överst och listan Tidigare uppdrag under">
 
 ## Vad som händer med ett CV i Markdown
 
@@ -90,7 +41,58 @@ Kunder utan logotyp får initialer.
 - Claude får inte hitta på något som inte står i originalet.
 - Är CV:t fortfarande över 10 sidor frågar Claude om det ska kortas mer, och hur.
 
-## Det här behöver du ha på datorn
+## Korta ner ett CV, steg för steg
+
+1. Bifoga CV:t som PDF, eller klistra in det som Markdown, och skriv till exempel *Korta ner det här CV:t*.
+2. Läs igenom resultatet innan det skickas till kund.
+
+Vill du bara ha en mindre fil, skriv *Minska filstorleken på det här CV:t*.
+
+## Installera skillen
+
+[![Spela instruktionsfilmen: Installera Magellos skills i Claude](https://raw.githubusercontent.com/magello-group/magello-marketplace/main/film/stillbild.png)](https://magello-group.github.io/magello-marketplace/film/installera-magellos-skills.mp4)
+
+Klicka på bilden för att se hur du gör. Filmen är 58 sekunder, med musik.
+
+### I Claude-appen
+
+1. Öppna **Plugins** i sidomenyn. Välj **Add** och **Add marketplace**.
+2. Klistra in adressen, slå på **Sync automatically** och klicka på **Sync**:
+
+   ```text
+   magello-group/magello-marketplace
+   ```
+
+   Det är listan över alla Magellos skills. Du lägger bara till den en gång.
+
+3. Håll muspekaren över raden med cv-compact och klicka på **+**.
+4. Starta en ny session.
+
+### Med terminalen
+
+```bash
+claude plugin marketplace add magello-group/magello-marketplace
+```
+
+```bash
+claude plugin install cv-compact@magello
+```
+
+### Uppdatera till en ny version
+
+Med **Sync automatically** uppdateras skillen av sig själv. Det kräver att Claudes GitHub-app har åtkomst till repot. Annars väljer du **Check for updates** i marknadsplatsens meny under **Plugins**.
+
+Har du installerat med terminalen, klistra in det här i en lokal session under **Code**:
+
+```text
+Uppdatera skillen cv-compact. Följ avsnittet "Installera eller uppdatera skillen" i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md
+```
+
+### Använd instruktionen utan att installera
+
+Skriv *Följ instruktionen i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md och korta ner CV:t.*
+
+### Det här behöver du ha på datorn
 
 - **PDF:** Claude Code, Python 3.11+ och Chrome eller Edge. CV:t ska vara i Magellos PDF-mall.
 - **Markdown:** inget extra.

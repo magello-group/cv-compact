@@ -1,0 +1,6 @@
+{
+  "name": "korta-cv",
+  "description": "Kortar ner långa Magello-CV:n, både sidor och filstorlek.",
+  "version": "1.0.0",
+  "author": {"name": "Magello"}
+}

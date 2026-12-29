@@ -1,12 +1,28 @@
 # Korta ner Magello-CV:n
 
-En instruktion som får Claude att korta ner långa konsult-CV:n. Allt finns i [AGENTS.md](AGENTS.md).
+En Claude-skill som kortar ner långa konsult-CV:n, både antal sidor och filstorlek.
+
+## Installera
+
+**Claude Code**, skriv i terminalen:
+
+```bash
+claude plugin marketplace add magello-group/cv-compact
+```
+
+```bash
+claude plugin install korta-cv@magello-cv
+```
+
+**Claude på webben eller i desktop-appen:** zippa mappen `skills/korta-cv` och ladda upp den där du hanterar dina skills.
 
 ## Så använder du den
 
-- Bifoga CV:t som PDF, eller klistra in det som Markdown, i Claude.
-- Skriv: *Följ instruktionen i [AGENTS.md](AGENTS.md). och korta ner CV:t.*
+- Bifoga CV:t som PDF, eller klistra in det som Markdown, och skriv till exempel *Korta ner det här CV:t*.
+- Vill du bara ha en mindre fil, skriv *Minska filstorleken på det här CV:t*.
 - Läs igenom resultatet innan det skickas till kund.
+
+Utan installation: skriv *Följ instruktionen i https://github.com/magello-group/cv-compact/blob/main/AGENTS.md och korta ner CV:t.*
 
 ## PDF in, ny PDF ut
 
@@ -14,6 +30,23 @@ En instruktion som får Claude att korta ner långa konsult-CV:n. Allt finns i [
 - Äldre uppdrag visas på två rader: logotyp, kund, roll, årtal och en mening om vad konsulten gjorde.
 - Utbildning, språk och övriga kompetenser behålls.
 - Magellos utseende behålls och sidnumren räknas om.
+- Bilder över 220 dpi räknas om till 150 dpi, så att filen blir mindre.
+
+### Så ser det ut
+
+Exemplet är ett påhittat CV som har körts genom skriptet. Layouten efterliknar Magellos mall men är förenklad.
+
+**Före, 10 sidor**
+
+![Påhittat CV före kortning, 10 sidor med ett eller två fullständiga uppdrag per sida](skills/korta-cv/assets/fore.png)
+
+**Efter, 5 sidor**
+
+![Samma CV efter kortning, 5 sidor där äldre uppdrag står i en kompakt lista](skills/korta-cv/assets/efter.png)
+
+**Övergången till äldre uppdrag.** Kunder utan logotyp får initialer.
+
+<img src="skills/korta-cv/assets/overgang.png" width="600" alt="Sida med ett fullständigt uppdrag överst och listan Tidigare uppdrag under">
 
 ## Markdown in, Markdown ut
 
@@ -33,4 +66,4 @@ En instruktion som får Claude att korta ner långa konsult-CV:n. Allt finns i [
 
 ## Viktigt
 
-- Lägg aldrig upp CV:n i det här repot. De innehåller personuppgifter.
+- Lägg aldrig upp CV:n i det här repot. De innehåller personuppgifter och repot är publikt.

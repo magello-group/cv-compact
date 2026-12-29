@@ -1,0 +1,11 @@
+# CV:n innehåller personuppgifter och får aldrig checkas in
+*.pdf
+*.docx
+arbete/
+inspect.txt
+config.json
+
+dist/
+venv/
+__pycache__/
+.DS_Store

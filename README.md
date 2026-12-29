@@ -2,6 +2,8 @@
 
 Långa konsult-CV:n är svåra att läsa och tunga att skicka. Den här skillen låter Claude korta ner dem, både antal sidor och filstorlek. De senaste uppdragen står kvar i sin helhet och de äldre blir en kompakt lista.
 
+Claude behöver CV:t från Matchello, antingen som **PDF** eller som **Markdown**.
+
 I exemplet nedan går ett påhittat CV från 10 till 5 sidor.
 
 ## Exempel: ett CV före och efter kortning
@@ -43,8 +45,9 @@ Kunder utan logotyp får initialer.
 
 ## Korta ner ett CV, steg för steg
 
-1. Bifoga CV:t som PDF, eller klistra in det som Markdown, och skriv till exempel *Korta ner det här CV:t*.
-2. Läs igenom resultatet innan det skickas till kund.
+1. Hämta CV:t från Matchello som PDF eller Markdown.
+2. Bifoga PDF:en, eller klistra in Markdown-texten, och skriv till exempel *Korta ner det här CV:t*.
+3. Läs igenom resultatet innan det skickas till kund.
 
 Vill du bara ha en mindre fil, skriv *Minska filstorleken på det här CV:t*.
 
@@ -94,8 +97,8 @@ Skriv *Följ instruktionen i https://github.com/magello-group/cv-compact/blob/ma
 
 ### Det här behöver du ha på datorn
 
-- **PDF:** Claude Code, Python 3.11+ och Chrome eller Edge. CV:t ska vara i Magellos PDF-mall.
-- **Markdown:** inget extra.
+- **PDF:** Claude Code, Python 3.11+ och Chrome eller Edge. CV:t ska vara en PDF från Matchello.
+- **Markdown:** inget extra. CV:t ska vara Markdown från Matchello.
 
 ## Skydda personuppgifterna i CV:t
 
